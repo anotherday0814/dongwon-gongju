@@ -416,14 +416,17 @@ legend small { color: var(--ink-2); font-weight: 600; }
 .qty-item.on { border-color: var(--deep); background: var(--sky); }
 .qty-thumb { width: 42px; height: 42px; border-radius: 8px; background: var(--white); flex: none; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); }
 .qty-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.qty-thumb.photo img, .mini-img.photo img { object-fit: cover; object-position: center top; }
 .qty-thumb.text-only { font-size: .7rem; font-weight: 800; color: var(--deep); background: var(--sky); }
 .qty-name { flex: 1; font-weight: 700; font-size: .93rem; line-height: 1.3; }
 .qty-name small { display: block; color: var(--ink-2); font-weight: 600; font-size: .78rem; }
+.qty-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 4px; }
+.qty-meta small { display: inline; margin: 0; line-height: 1.4; }
 .ice-badge {
-  display: inline-block; margin-left: 4px; padding: 2px 8px; border-radius: 999px; vertical-align: 1px;
+  display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px; line-height: 1.5;
   background: #E0F7FF; color: #0369A1; border: 1px solid #A5E3FA; font-style: normal; font-size: .72rem; font-weight: 800; white-space: nowrap;
 }
-.ice-badge::before { content: "❄ "; }
+.ice-badge::before { content: "❄"; margin-right: 4px; }
 .stepper { display: flex; align-items: center; gap: 4px; }
 .stepper button {
   width: 36px; height: 36px; border-radius: 10px; border: 1.5px solid var(--sky-2); background: var(--white);
@@ -878,7 +881,7 @@ legend small { color: var(--ink-2); font-weight: 600; }
     { id: 'dw2',    benefit: '라벨이 없어 분리배출이 쉽고, 가정 식수와 요리용으로 넉넉히 쓰기 좋은 생수입니다.', brand: 'dongwon', brandName: '동원샘물', name: '동원샘물 무라벨 2L 6입',     short: '2L',     desc: '가정 상비용 · 현장 대용량 보급',        img: 'images/dongwon-2l.png',        unit: '묶음', tags: ['무라벨', '현장배달'] },
     { id: 'dw500',  benefit: '휴대가 편한 무라벨 500ml로 작업 현장이나 각종 행사에서 나눠 마시기 좋습니다.', brand: 'dongwon', brandName: '동원샘물', name: '동원샘물 무라벨 500ml 20입', short: '500ml',  desc: '현장·행사 개인 지급용 휴대 사이즈',     img: 'images/dongwon-500ml.png',     unit: '묶음', tags: ['무라벨', '현장배달', '행사'] },
     { id: 'sp189',  benefit: '100% 천연 암반수 말통으로 냉온수기 사용량이 많은 사무실과 매장에 경제적입니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 18.9L',               short: '18.9L',  desc: '냉온수기 정기배송 대용량',              img: 'images/sparkle-18.9l.png',     unit: '통',   tags: ['냉온수기', '정기배송'] },
-    { id: 'sp15',   benefit: '갓 생산된 새 PET 용기로 빈통 분실 걱정 없이 회수나 간편 분리배출이 가능합니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 15L 새 PET',          short: '15L',    desc: '빈통 분실 부담 ZERO · 갓 생산된 새 PET', img: 'images/sparkle-15l-poster.png', unit: '병',  tags: ['NEW', '분리배출 가능'], poster: true },
+    { id: 'sp15',   benefit: '갓 생산된 새 PET 용기로 빈통 분실 걱정 없이 회수나 간편 분리배출이 가능합니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 15L 새 PET',          short: '15L',    desc: '빈통 분실 부담 ZERO · 갓 생산된 새 PET', img: 'images/sparkle-15l-poster.png', thumb: 'images/sparkle-15l.png', unit: '병',  tags: ['NEW', '분리배출 가능'], poster: true },
     { id: 'sp2',    benefit: '라벨 제거 번거로움이 없는 친환경 페트로, 가정에서 매일 시원하게 마시기 좋습니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 무라벨 2L 6입',       short: '2L',     desc: '가정 상비용 · 현장 대용량 보급',        img: 'images/sparkle-2l.png',        unit: '묶음', tags: ['무라벨', '현장배달'] },
     { id: 'sp500',  benefit: '목 넘김이 깔끔한 암반수 500ml 묶음으로 사무실 회의나 야외 활동에 실용적입니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 무라벨 500ml 20입',   short: '500ml',  desc: '현장·행사 개인 지급용 휴대 사이즈',     img: 'images/sparkle-500ml.png',     unit: '묶음', tags: ['무라벨', '행사'] },
     { id: 'sp330',  benefit: '한 번에 남김없이 마시는 미니 용량으로 세미나, 방문객 응대, 각종 행사에 제격입니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 무라벨 소용량 330ml 20입', short: '330ml', desc: '행사·회의·답례용 소용량',         img: 'images/sparkle-330ml.png',     unit: '묶음', tags: ['소용량', '각종행사'] }
@@ -970,6 +973,7 @@ legend small { color: var(--ink-2); font-weight: 600; }
   }
 
   function thumbHTML(p, cls) {
+    if (p.thumb) return '<div class="' + cls + ' photo"><img src="' + esc(p.thumb) + '" alt="' + esc(p.name) + '" loading="lazy" /></div>';
     if (p.poster) return '<div class="' + cls + ' text-only">' + esc(p.short) + '</div>';
     return '<div class="' + cls + '"><img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" /></div>';
   }
@@ -1121,8 +1125,9 @@ legend small { color: var(--ink-2); font-weight: 600; }
     return '<li class="qty-item" data-id="' + p.id + '">' +
       thumbHTML(p, 'qty-thumb') +
       '<span class="qty-name">' + esc(p.name) +
-        (ICE_OK[p.id] ? ' <em class="ice-badge">하계 시즌 얼음물 가능</em>' : '') +
-        '<small>' + esc(p.brandName) + '</small></span>' +
+        '<span class="qty-meta"><small>' + esc(p.brandName) + '</small>' +
+        (ICE_OK[p.id] ? '<em class="ice-badge">하계 시즌 얼음물 가능</em>' : '') +
+        '</span></span>' +
       '<span class="stepper" data-unit="' + esc(p.unit) + '">' +
         '<button type="button" data-step="-1" aria-label="' + esc(p.name) + ' 수량 빼기">−</button>' +
         '<input type="number" inputmode="numeric" min="0" max="999" value="0" aria-label="' + esc(p.name) + ' 수량" />' +
