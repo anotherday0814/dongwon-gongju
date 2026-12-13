@@ -1,0 +1,19 @@
+{
+  "name": "동원샘물 공주대리점",
+  "short_name": "동원샘물 공주",
+  "description": "공주·세종 생수 배달과 냉온수기 기계임대. 용도별 추천과 문자 견적 문구 만들기.",
+  "id": "/dongwon-gongju/",
+  "start_url": "/dongwon-gongju/",
+  "scope": "/dongwon-gongju/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "ko",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0A4DA2",
+  "categories": ["shopping", "food", "business"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

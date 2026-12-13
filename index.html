@@ -9,6 +9,11 @@
   <meta property="og:description" content="신속한 배송 · 공주,세종 배달 · 현장배달 · 기계임대 · 각종행사 배달" />
   <meta property="og:image" content="images/dongwon-18.9l.png" />
   <meta name="theme-color" content="#0A4DA2" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="동원샘물 공주" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
@@ -1262,6 +1267,13 @@ legend small { color: var(--ink-2); font-weight: 600; }
     if (e.key === 'Escape' && !modal.hidden) closeModal();
   });
 })();
+  </script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
   </script>
 </body>
 </html>
