@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>동원샘물 공주대리점 | 공주·세종 생수 배달 · 냉온수기 기계임대</title>
+  <meta name="description" content="신속한 배송, 공주·세종 생수 배달의 기준. 동원샘물·스파클 18.9L, 15L PET, 2L, 500ml, 330ml 가정·사무실·현장배달·각종행사 배달과 냉온수기 기계임대. 담당자 유세희 010-5775-1920" />
+  <meta property="og:title" content="동원샘물 공주대리점 — 공주·세종 생수 배달" />
+  <meta property="og:description" content="신속한 배송 · 공주,세종 배달 · 현장배달 · 기계임대 · 각종행사 배달" />
+  <meta property="og:image" content="images/dongwon-18.9l.png" />
+  <meta name="theme-color" content="#0A4DA2" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <style>
+/* ==========================================================
+   동원샘물 공주대리점 — 인터랙티브 랜딩페이지
+   Deep Blue #0A4DA2 · Sky Blue #E8F4FF · White
+   ========================================================== */
+
+:root {
+  --deep: #0A4DA2;
+  --deep-2: #083B7D;
+  --deep-3: #062C5E;
+  --sky: #E8F4FF;
+  --sky-2: #CFE6FF;
+  --aqua: #3FA2F6;
+  --white: #FFFFFF;
+  --ink: #0E1B2E;
+  --ink-2: #44546A;
+  --line: #D9E6F5;
+  --radius: 20px;
+  --radius-sm: 12px;
+  --shadow: 0 10px 30px rgba(10, 77, 162, 0.10);
+  --shadow-lg: 0 20px 50px rgba(10, 77, 162, 0.18);
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --maxw: 1140px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+
+html, body { overflow-x: clip; }
+body {
+  margin: 0;
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  line-height: 1.6;
+  word-break: keep-all;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+button { font: inherit; color: inherit; cursor: pointer; }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.container { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+
+:focus-visible { outline: 3px solid var(--aqua); outline-offset: 3px; border-radius: 6px; }
+
+/* ---------- 버튼 ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 52px; padding: 0 26px;
+  border-radius: 999px; border: 2px solid transparent;
+  font-weight: 700; font-size: 1rem; text-decoration: none;
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease), background .25s, color .25s;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+.btn-primary { background: var(--deep); color: var(--white); box-shadow: 0 8px 20px rgba(10, 77, 162, .3); }
+.btn-primary:hover { background: var(--deep-2); box-shadow: 0 12px 26px rgba(10, 77, 162, .35); }
+.btn-ghost { background: rgba(255, 255, 255, .14); color: var(--white); border-color: rgba(255, 255, 255, .55); backdrop-filter: blur(6px); }
+.btn-ghost:hover { background: rgba(255, 255, 255, .24); }
+.btn-outline { background: var(--white); color: var(--deep); border-color: var(--deep); }
+.btn-outline:hover { background: var(--sky); }
+.btn-block { width: 100%; }
+.btn-text { background: none; border: 0; color: var(--ink-2); text-decoration: underline; padding: 8px; font-size: .92rem; }
+
+/* ---------- 상단 바 ---------- */
+.topbar {
+  position: fixed; inset: 0 0 auto 0; z-index: 50;
+  display: flex; align-items: center; gap: 24px;
+  height: 64px; padding: 0 24px;
+  color: var(--white);
+  transition: background .3s, box-shadow .3s, color .3s;
+}
+.topbar.is-solid { background: rgba(255, 255, 255, .94); color: var(--ink); box-shadow: 0 2px 16px rgba(10, 77, 162, .08); backdrop-filter: blur(10px); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-size: 1.08rem; letter-spacing: -.01em; }
+.brand b { font-weight: 800; }
+.brand-drop {
+  width: 22px; height: 22px; background: currentColor;
+  border-radius: 50% 50% 50% 0; transform: rotate(-45deg);
+}
+.topbar.is-solid .brand-drop { background: var(--deep); }
+.topnav { display: flex; gap: 22px; margin-left: auto; }
+.topnav a { text-decoration: none; font-weight: 600; font-size: .95rem; opacity: .88; }
+.topnav a:hover { opacity: 1; }
+.topcall {
+  text-decoration: none; font-weight: 800; padding: 8px 16px; border-radius: 999px;
+  border: 1.5px solid currentColor; font-size: .95rem; white-space: nowrap;
+}
+.topbar.is-solid .topcall { background: var(--deep); color: var(--white); border-color: var(--deep); }
+
+/* ---------- 1. 히어로 ---------- */
+.hero {
+  position: relative; overflow: hidden;
+  min-height: 92vh; min-height: 92svh;
+  display: flex; align-items: center;
+  padding: 110px 0 170px;
+  color: var(--white);
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(63, 162, 246, .45), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(232, 244, 255, .18), transparent 60%),
+    linear-gradient(160deg, #0B5BC0 0%, var(--deep) 45%, var(--deep-3) 100%);
+}
+.hero-inner { position: relative; z-index: 3; width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 20px; text-align: center; }
+.hero-kicker {
+  display: inline-block; margin: 0 0 18px; padding: 6px 14px; border-radius: 999px;
+  background: rgba(255, 255, 255, .14); font-weight: 600; font-size: .92rem; letter-spacing: .02em;
+  animation: rise .9s var(--ease) both;
+}
+.hero-title { margin: 0; font-weight: 800; letter-spacing: -.03em; line-height: 1.2; }
+.hero-title .line { display: block; font-size: clamp(1.9rem, 5.4vw, 3.6rem); animation: rise .9s var(--ease) both; }
+.hero-title .line:nth-child(2) { animation-delay: .12s; }
+.hero-title .brand-line {
+  margin-top: 14px; font-size: clamp(1.25rem, 3vw, 1.8rem); font-weight: 700;
+  color: var(--sky); animation-delay: .24s; letter-spacing: -.01em;
+}
+.hero-title .brand-line::before, .hero-title .brand-line::after {
+  content: ""; display: inline-block; vertical-align: middle; width: 34px; height: 1.5px;
+  background: rgba(232, 244, 255, .6); margin: 0 12px;
+}
+
+.pill-list {
+  list-style: none; padding: 0; margin: 30px auto 0;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 760px;
+}
+.pill-list li {
+  padding: 9px 18px; border-radius: 999px; font-weight: 700; font-size: .98rem;
+  background: var(--white); color: var(--deep);
+  box-shadow: 0 6px 16px rgba(3, 24, 56, .25);
+  animation: pop .6s var(--ease) both;
+}
+.pill-list li:nth-child(1) { animation-delay: .35s; }
+.pill-list li:nth-child(2) { animation-delay: .43s; }
+.pill-list li:nth-child(3) { animation-delay: .51s; }
+.pill-list li:nth-child(4) { animation-delay: .59s; }
+.pill-list li:nth-child(5) { animation-delay: .67s; }
+.pill-list li::before { content: "✓"; margin-right: 6px; color: var(--aqua); }
+
+.hero-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 34px; animation: rise .9s .75s var(--ease) both; }
+.hero-contact { margin: 22px 0 0; opacity: .9; animation: rise .9s .85s var(--ease) both; }
+.hero-contact a { font-weight: 800; text-decoration: none; border-bottom: 1.5px solid rgba(255, 255, 255, .6); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes pop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+
+/* 물결 */
+.waves { position: absolute; left: 0; right: 0; bottom: -1px; height: 160px; z-index: 2; overflow: hidden; }
+.wave { position: absolute; bottom: 0; left: 0; width: 200%; height: 100%; }
+.wave path { fill: var(--white); }
+.wave-back  { opacity: .22; animation: drift 18s linear infinite; height: 150px; }
+.wave-mid   { opacity: .42; animation: drift 12s linear infinite reverse; height: 120px; }
+.wave-front { opacity: 1;   animation: drift 9s linear infinite; height: 90px; }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* 물방울 */
+.bubbles { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.bubbles i {
+  position: absolute; bottom: -30px; width: 14px; height: 14px; border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, .9), rgba(255, 255, 255, .15) 60%);
+  animation: bubble 12s linear infinite; opacity: 0;
+}
+.bubbles i:nth-child(1) { left: 8%;  animation-delay: 0s;  transform: scale(.8); }
+.bubbles i:nth-child(2) { left: 20%; animation-delay: 3s;  width: 22px; height: 22px; }
+.bubbles i:nth-child(3) { left: 33%; animation-delay: 6s; }
+.bubbles i:nth-child(4) { left: 47%; animation-delay: 1.5s; width: 10px; height: 10px; }
+.bubbles i:nth-child(5) { left: 61%; animation-delay: 4.5s; width: 18px; height: 18px; }
+.bubbles i:nth-child(6) { left: 74%; animation-delay: 7.5s; }
+.bubbles i:nth-child(7) { left: 86%; animation-delay: 2.2s; width: 26px; height: 26px; }
+.bubbles i:nth-child(8) { left: 94%; animation-delay: 9s; width: 12px; height: 12px; }
+@keyframes bubble {
+  0% { transform: translateY(0); opacity: 0; }
+  10% { opacity: .8; }
+  100% { transform: translateY(-95vh); opacity: 0; }
+}
+
+/* 마키 */
+.marquee { background: var(--white); border-bottom: 1px solid var(--line); overflow: hidden; padding: 14px 0; }
+.marquee-track { display: flex; width: max-content; animation: marquee 26s linear infinite; }
+.marquee-track span {
+  display: inline-flex; align-items: center; gap: 18px; padding-right: 18px;
+  font-weight: 800; font-size: 1.15rem; color: var(--deep); white-space: nowrap; letter-spacing: -.01em;
+}
+.marquee-track span::after { content: "💧"; font-size: .9rem; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+/* ---------- 공통 섹션 ---------- */
+.section { padding: 96px 0; }
+.section-sky { background: var(--sky); }
+.section-deep {
+  background:
+    radial-gradient(900px 500px at 100% 0%, rgba(63, 162, 246, .35), transparent 60%),
+    linear-gradient(170deg, var(--deep) 0%, var(--deep-3) 100%);
+  color: var(--white);
+}
+.section-head { text-align: center; max-width: 680px; margin: 0 auto 44px; }
+.section-head.left { text-align: left; margin-left: 0; }
+.section-head h2 { margin: 10px 0 12px; font-size: clamp(1.7rem, 3.6vw, 2.5rem); line-height: 1.25; letter-spacing: -.03em; font-weight: 800; }
+.section-head p { margin: 0; color: var(--ink-2); font-size: 1.05rem; }
+.section-head.light p { color: rgba(232, 244, 255, .85); }
+.eyebrow {
+  display: inline-block; padding: 5px 12px; border-radius: 999px;
+  background: var(--sky); color: var(--deep); font-weight: 800; font-size: .82rem; letter-spacing: .04em;
+}
+.section-sky .eyebrow { background: var(--white); }
+.section-deep .eyebrow { background: rgba(255, 255, 255, .15); color: var(--white); }
+
+/* 스크롤 등장 */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+/* ---------- 2. 추천기 ---------- */
+.use-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.use-card {
+  position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
+  padding: 24px 22px; text-align: left;
+  background: var(--white); border: 2px solid var(--line); border-radius: var(--radius);
+  transition: transform .3s var(--ease), border-color .3s, box-shadow .3s, background .3s;
+}
+.use-card:hover { transform: translateY(-4px); border-color: var(--sky-2); box-shadow: var(--shadow); }
+.use-card strong { font-size: 1.1rem; letter-spacing: -.02em; }
+.use-card small { color: var(--ink-2); font-size: .9rem; }
+.use-icon {
+  display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 8px;
+  border-radius: 16px; background: var(--sky); color: var(--deep);
+  transition: background .3s, color .3s;
+}
+.use-icon svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.use-card[aria-selected="true"] { border-color: var(--deep); background: var(--deep); color: var(--white); box-shadow: var(--shadow-lg); }
+.use-card[aria-selected="true"] small { color: rgba(232, 244, 255, .85); }
+.use-card[aria-selected="true"] .use-icon { background: rgba(255, 255, 255, .16); color: var(--white); }
+.use-card[aria-selected="true"]::after {
+  content: "선택됨"; position: absolute; top: 16px; right: 16px;
+  font-size: .75rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--white); color: var(--deep);
+}
+
+.result { margin-top: 28px; }
+.result-empty {
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  padding: 36px 20px; border: 2px dashed var(--sky-2); border-radius: var(--radius);
+  color: var(--ink-2); font-weight: 600; background: linear-gradient(180deg, #F7FBFF, var(--white));
+}
+.result-empty-drop {
+  width: 18px; height: 18px; background: var(--aqua); border-radius: 50% 50% 50% 0; transform: rotate(-45deg);
+  animation: bob 1.6s ease-in-out infinite;
+}
+@keyframes bob { 0%, 100% { transform: rotate(-45deg) translate(0, 0); } 50% { transform: rotate(-45deg) translate(3px, -3px); } }
+
+.result-card {
+  display: grid; grid-template-columns: 1.15fr 1fr; gap: 0;
+  border-radius: 24px; overflow: hidden; background: var(--white);
+  box-shadow: var(--shadow-lg); border: 1px solid var(--line);
+  animation: resultIn .55s var(--ease) both;
+}
+@keyframes resultIn { from { opacity: 0; transform: translateY(16px) scale(.985); } to { opacity: 1; transform: none; } }
+.result-main { padding: 34px; }
+.result-tag { display: inline-block; font-size: .82rem; font-weight: 800; color: var(--deep); background: var(--sky); padding: 5px 12px; border-radius: 999px; }
+.result-main h3 { margin: 12px 0 8px; font-size: 1.55rem; letter-spacing: -.03em; line-height: 1.3; }
+.result-main > p { margin: 0 0 20px; color: var(--ink-2); }
+.result-products { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 12px; margin-bottom: 22px; }
+.mini {
+  border: 1px solid var(--line); border-radius: 14px; padding: 10px; background: #FAFCFF;
+  animation: resultIn .5s var(--ease) both;
+}
+.mini-img { aspect-ratio: 1; border-radius: 10px; background: var(--white); display: grid; place-items: center; overflow: hidden; }
+.mini-img img { width: 100%; height: 100%; object-fit: contain; }
+.mini-img.text-only { background: linear-gradient(160deg, var(--sky), var(--white)); color: var(--deep); font-weight: 800; font-size: 1.5rem; }
+.mini b { display: block; margin-top: 8px; font-size: .88rem; line-height: 1.35; letter-spacing: -.02em; }
+.mini small { color: var(--ink-2); font-size: .78rem; }
+
+.result-side { background: var(--sky); padding: 34px; display: flex; flex-direction: column; }
+.result-side h4 { margin: 0 0 14px; font-size: 1.05rem; color: var(--deep); }
+.checklist { list-style: none; margin: 0 0 24px; padding: 0; display: grid; gap: 10px; }
+.checklist li { position: relative; padding-left: 30px; font-weight: 600; }
+.checklist li::before {
+  content: ""; position: absolute; left: 0; top: 3px; width: 20px; height: 20px; border-radius: 50%;
+  background: var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5.5 10.5 3 3 6-7' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;
+}
+.result-side .btn { margin-top: auto; }
+.result-sub { display: flex; gap: 8px; margin-top: 10px; }
+.result-sub .btn { flex: 1; min-height: 46px; font-size: .93rem; padding: 0 14px; }
+.sms-preview { margin: 0 0 16px; padding: 14px; border-radius: 14px; background: var(--white); font-size: .88rem; color: var(--ink-2); line-height: 1.55; border: 1px solid var(--sky-2); }
+
+/* ---------- 3. 비교 ---------- */
+.compare-wrap { display: grid; grid-template-columns: 1.25fr .9fr; gap: 48px; align-items: center; }
+.compare-wrap > *, .order-wrap > *, .result-card > * { min-width: 0; }
+.table-scroll { overflow-x: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
+.compare-table { width: 100%; border-collapse: collapse; background: var(--white); min-width: 520px; }
+.compare-table th, .compare-table td { padding: 16px 18px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; font-size: .97rem; }
+.compare-table thead th { background: #F3F8FF; font-size: .9rem; color: var(--ink-2); font-weight: 800; }
+.compare-table thead th.hl { background: var(--deep); color: var(--white); }
+.compare-table tbody th { width: 26%; color: var(--ink); font-weight: 800; white-space: nowrap; }
+.compare-table td { color: var(--ink-2); }
+.compare-table td.hl { background: rgba(232, 244, 255, .6); color: var(--deep); }
+.compare-table td.hl b { font-weight: 800; }
+.compare-table td.hl span { font-size: .87rem; color: var(--ink-2); }
+.compare-table tr:last-child th, .compare-table tr:last-child td { border-bottom: 0; }
+.note { font-size: .88rem; color: var(--ink-2); margin: 14px 2px 0; }
+
+.poster { margin: 0; text-align: center; }
+.poster-btn { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; border-radius: var(--radius); }
+.poster-crop {
+  display: block; overflow: hidden; border-radius: var(--radius);
+  box-shadow: var(--shadow-lg); background: var(--white);
+  transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+}
+.poster-crop img { width: 100%; height: auto; transition: transform .6s var(--ease); }
+.poster-btn:hover .poster-crop { transform: translateY(-4px) rotate(-.4deg); }
+.poster-btn:hover .poster-crop img { transform: scale(1.03); }
+.zoom-chip {
+  position: absolute; right: 14px; bottom: 14px; display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 14px; border-radius: 999px; background: rgba(6, 44, 94, .85); color: var(--white);
+  font-weight: 700; font-size: .85rem; backdrop-filter: blur(4px);
+}
+.zoom-chip svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.poster figcaption { margin-top: 12px; font-size: .88rem; color: var(--ink-2); }
+
+/* ---------- 4. 제품 ---------- */
+.brand-tabs { display: flex; justify-content: center; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
+.brand-tab {
+  padding: 10px 22px; border-radius: 999px; border: 2px solid var(--line); background: var(--white);
+  font-weight: 800; transition: all .25s var(--ease);
+}
+.brand-tab:hover { border-color: var(--sky-2); }
+.brand-tab.is-active { background: var(--deep); border-color: var(--deep); color: var(--white); }
+
+.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 270px)); grid-auto-rows: 1fr; justify-content: center; gap: 20px; }
+@media (max-width: 560px) { .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .product-body { padding: 14px 12px 16px; } .product-body h3 { font-size: .98rem; } .product-body .product-benefit { font-size: 13px; } .product-body .tags { margin-bottom: 8px; } }
+.product {
+  height: 100%; display: flex; flex-direction: column; background: var(--white);
+  border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .35s;
+}
+.product:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--sky-2); }
+.product-img { position: relative; aspect-ratio: 1 / 1; min-height: 0; overflow: hidden; background: linear-gradient(180deg, #F6FAFF, var(--white)); display: grid; place-items: center; padding: 16px; cursor: zoom-in; border: 0; width: 100%; }
+.product-img img { width: 100%; height: 100%; object-fit: contain; transition: transform .5s var(--ease); }
+.product:hover .product-img img { transform: scale(1.05); }
+.badge {
+  position: absolute; top: 12px; left: 12px; padding: 4px 10px; border-radius: 999px;
+  font-size: .75rem; font-weight: 800; color: var(--white); background: var(--deep);
+}
+.badge.sparkle { background: var(--aqua); }
+.product-body { padding: 18px 18px 20px; display: flex; flex-direction: column; gap: 6px; flex: 1 1 auto; }
+.product-body h3 { margin: 0; font-size: 1.08rem; letter-spacing: -.02em; }
+.product-body p { margin: 0; color: var(--ink-2); font-size: .9rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+.tags span { font-size: .75rem; font-weight: 700; color: var(--deep); background: var(--sky); padding: 3px 9px; border-radius: 999px; }
+.product-body .product-benefit {
+  margin: auto 0 0; padding-top: 12px; border-top: 1px solid var(--line);
+  font-size: 13.5px; line-height: 1.5; color: #64748B; letter-spacing: -.01em;
+}
+
+.product.is-hidden { display: none; }
+.product.enter { animation: resultIn .5s var(--ease) both; }
+
+/* ---------- 5. 견적 생성기 ---------- */
+.order-wrap { display: grid; grid-template-columns: 1.2fr .9fr; gap: 28px; align-items: start; }
+.order-form {
+  background: var(--white); color: var(--ink); border-radius: 24px; padding: 30px;
+  box-shadow: 0 30px 60px rgba(3, 24, 56, .35);
+}
+fieldset { border: 0; margin: 0 0 24px; padding: 0; }
+fieldset:last-child { margin-bottom: 0; }
+legend { font-weight: 800; margin-bottom: 10px; font-size: 1rem; }
+legend small { color: var(--ink-2); font-weight: 600; }
+
+.seg { display: flex; flex-wrap: wrap; gap: 8px; }
+.seg label { flex: 1 1 auto; }
+.seg input { position: absolute; opacity: 0; pointer-events: none; }
+.seg span {
+  display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 16px;
+  border-radius: 12px; border: 2px solid var(--line); font-weight: 700; cursor: pointer; transition: all .2s;
+  white-space: nowrap;
+}
+.seg label:hover span { border-color: var(--sky-2); }
+.seg input:checked + span { border-color: var(--deep); background: var(--deep); color: var(--white); }
+.seg input:focus-visible + span { outline: 3px solid var(--aqua); outline-offset: 2px; }
+
+.check { display: flex; align-items: center; gap: 12px; font-weight: 700; cursor: pointer; padding: 14px 16px; border-radius: 12px; border: 2px solid var(--line); transition: border-color .2s, background .2s; }
+.check input { position: absolute; opacity: 0; }
+.check-box { width: 24px; height: 24px; border-radius: 7px; border: 2px solid var(--sky-2); flex: none; transition: all .2s; }
+.check input:checked ~ .check-box {
+  background: var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m5 10.5 3.2 3.2L15 6.5' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat;
+  border-color: var(--deep);
+}
+.check:has(input:checked) { border-color: var(--deep); background: var(--sky); }
+.check input:focus-visible ~ .check-box { outline: 3px solid var(--aqua); outline-offset: 2px; }
+
+.qty-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.qty-item {
+  display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line);
+  transition: border-color .2s, background .2s;
+}
+.qty-item.on { border-color: var(--deep); background: var(--sky); }
+.qty-thumb { width: 42px; height: 42px; border-radius: 8px; background: var(--white); flex: none; display: grid; place-items: center; overflow: hidden; border: 1px solid var(--line); }
+.qty-thumb img { width: 100%; height: 100%; object-fit: contain; }
+.qty-thumb.text-only { font-size: .7rem; font-weight: 800; color: var(--deep); background: var(--sky); }
+.qty-name { flex: 1; font-weight: 700; font-size: .93rem; line-height: 1.3; }
+.qty-name small { display: block; color: var(--ink-2); font-weight: 600; font-size: .78rem; }
+.stepper { display: flex; align-items: center; gap: 4px; }
+.stepper button {
+  width: 36px; height: 36px; border-radius: 10px; border: 1.5px solid var(--sky-2); background: var(--white);
+  font-size: 1.2rem; font-weight: 800; color: var(--deep); line-height: 1; transition: background .2s;
+}
+.stepper button:hover { background: var(--sky); }
+.stepper input {
+  width: 44px; height: 36px; text-align: center; border: 0; background: transparent; font: inherit; font-weight: 800; font-size: 1.02rem;
+  -moz-appearance: textfield; appearance: textfield;
+}
+.stepper input::-webkit-outer-spin-button, .stepper input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+.unit { font-size: .8rem; color: var(--ink-2); min-width: 22px; }
+
+.text-input {
+  width: 100%; min-height: 48px; padding: 0 14px; border-radius: 12px; border: 2px solid var(--line); font: inherit;
+  transition: border-color .2s;
+}
+.text-input:focus { outline: none; border-color: var(--deep); }
+
+.order-preview { position: sticky; top: 88px; }
+.phone {
+  background: #F2F6FB; color: var(--ink); border-radius: 28px; padding: 18px; border: 8px solid #0B2346;
+  box-shadow: 0 30px 60px rgba(3, 24, 56, .4);
+}
+.phone-head { display: flex; align-items: center; gap: 10px; padding: 4px 4px 14px; border-bottom: 1px solid #DCE5F0; margin-bottom: 14px; }
+.phone-head b { display: block; font-size: .95rem; }
+.phone-head small { color: var(--ink-2); }
+.avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--deep); color: var(--white); display: grid; place-items: center; font-weight: 800; }
+.bubble {
+  margin-left: auto; max-width: 92%; padding: 14px 16px; border-radius: 20px 20px 6px 20px;
+  background: var(--deep); color: var(--white); font-size: .94rem; line-height: 1.6; white-space: pre-wrap;
+  min-height: 80px; transition: background .2s;
+}
+.bubble.flash { animation: flash .45s var(--ease); }
+@keyframes flash { 0% { transform: scale(.98); } 60% { transform: scale(1.01); } 100% { transform: none; } }
+.char-count { text-align: right; font-size: .78rem; color: var(--ink-2); margin: 8px 4px 0; }
+.contact-box {
+  margin-top: 18px; padding: 18px 18px 16px; border-radius: 18px;
+  background: rgba(232, 244, 255, .14); border: 1px solid rgba(232, 244, 255, .35);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: var(--white);
+}
+.contact-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.contact-who { margin: 0; font-size: .95rem; font-weight: 600; color: rgba(232, 244, 255, .92); }
+.contact-tel { display: inline-block; font-size: 1.28rem; font-weight: 800; color: var(--white); text-decoration: none; letter-spacing: .01em; }
+.contact-tel:hover { text-decoration: underline; }
+.num-copy {
+  flex: none; padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .7);
+  background: transparent; color: var(--white); font-size: .8rem; font-weight: 700; transition: background .2s, color .2s;
+}
+.num-copy:hover { background: rgba(255, 255, 255, .16); }
+.num-copy.done { background: var(--white); color: var(--deep); border-color: var(--white); }
+.contact-guide { margin: 10px 0 0; font-size: .86rem; line-height: 1.55; color: rgba(232, 244, 255, .88); }
+
+.order-actions { display: grid; gap: 10px; margin-top: 16px; }
+.btn-copy {
+  background: var(--white); color: var(--deep); font-weight: 800; font-size: 1.05rem;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .25);
+}
+.btn-copy:hover { background: var(--sky); }
+.btn-copy.done { background: var(--sky); }
+.order-actions .btn-text { color: rgba(232, 244, 255, .85); justify-self: center; }
+
+/* ---------- 푸터 ---------- */
+.footer { background: var(--deep-3); color: rgba(232, 244, 255, .85); padding: 44px 0 100px; }
+.footer-inner { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+.footer p { margin: 0 0 4px; }
+.footer-brand { font-weight: 800; color: var(--white); font-size: 1.15rem; }
+.footer-contact { text-align: right; }
+.footer-contact a { font-size: 1.5rem; font-weight: 800; color: var(--white); text-decoration: none; }
+.copyright { text-align: center; font-size: .8rem; opacity: .6; margin: 28px 0 0; }
+
+/* ---------- 모바일 하단 바 ---------- */
+.dock { display: none; }
+
+/* ---------- 모달 ---------- */
+.modal {
+  position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px;
+  background: rgba(4, 18, 40, .86); backdrop-filter: blur(6px);
+  opacity: 0; transition: opacity .3s;
+}
+.modal.open { opacity: 1; }
+.modal[hidden] { display: none; }
+.modal img {
+  max-width: min(92vw, 900px); max-height: 88vh; width: auto; border-radius: 14px; box-shadow: 0 30px 80px rgba(0, 0, 0, .5);
+  transform: scale(.94); transition: transform .35s var(--ease); background: var(--white);
+}
+.modal.open img { transform: none; }
+.modal-close {
+  position: absolute; top: 16px; right: 16px; width: 48px; height: 48px; border-radius: 50%;
+  border: 0; background: rgba(255, 255, 255, .15); color: var(--white); font-size: 2rem; line-height: 1;
+}
+.modal-close:hover { background: rgba(255, 255, 255, .28); }
+
+/* ---------- 토스트 ---------- */
+.toast {
+  position: fixed; left: 50%; bottom: 96px; z-index: 120; transform: translate(-50%, 20px);
+  max-width: calc(100vw - 32px); padding: 12px 20px; border-radius: 999px; background: var(--ink); color: var(--white); font-weight: 700; font-size: .93rem;
+  opacity: 0; pointer-events: none; transition: opacity .3s, transform .3s var(--ease); text-align: center;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* ---------- 반응형 ---------- */
+@media (max-width: 1000px) {
+  .use-grid { grid-template-columns: repeat(2, 1fr); }
+  .result-card { grid-template-columns: 1fr; }
+  .compare-wrap { grid-template-columns: 1fr; }
+  .poster { max-width: 460px; margin: 0 auto; }
+  .order-wrap { grid-template-columns: 1fr; }
+  .order-preview { position: static; }
+}
+
+@media (max-width: 760px) {
+  .topnav { display: none; }
+  .topbar { padding: 0 16px; }
+  .topcall { margin-left: auto; padding: 7px 12px; font-size: .88rem; }
+  .section { padding: 72px 0; }
+  .hero { padding: 96px 0 150px; }
+  .hero-title .brand-line::before, .hero-title .brand-line::after { width: 18px; margin: 0 8px; }
+  .pill-list li { font-size: .9rem; padding: 8px 14px; }
+  .hero-cta .btn { width: 100%; }
+  .use-card { padding: 18px 16px; }
+  .use-card strong { font-size: 1rem; }
+  .use-card[aria-selected="true"]::after { display: none; }
+  .result-main, .result-side { padding: 24px 20px; }
+  .result-main h3 { font-size: 1.3rem; }
+  .order-form { padding: 22px 16px; }
+  .qty-item { flex-wrap: wrap; }
+  .qty-name { min-width: 0; }
+  .footer-contact { text-align: left; }
+  .dock {
+    display: grid; grid-template-columns: 1fr 2fr; gap: 8px;
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, .96); box-shadow: 0 -6px 20px rgba(10, 77, 162, .12); backdrop-filter: blur(8px);
+    transform: translateY(110%); transition: transform .35s var(--ease);
+  }
+  .dock.show { transform: none; }
+  .dock a { display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 14px; font-weight: 800; text-decoration: none; }
+  .dock-call { border: 2px solid var(--deep); color: var(--deep); }
+  .dock-sms { background: var(--deep); color: var(--white); }
+}
+
+@media (max-width: 560px) {
+  .compare-table { min-width: 0; }
+  .compare-table th, .compare-table td { padding: 12px 10px; font-size: .86rem; }
+  .compare-table tbody th { width: 24%; white-space: normal; }
+  .compare-table td.hl span { font-size: .78rem; }
+  .qty-item { display: grid; grid-template-columns: 42px 1fr; grid-template-areas: "thumb name" "thumb step"; column-gap: 12px; row-gap: 6px; }
+  .qty-thumb { grid-area: thumb; align-self: center; }
+  .qty-name { grid-area: name; }
+  .qty-item .stepper { grid-area: step; justify-self: start; }
+  .qty-item .unit { display: none; }
+  .qty-item .stepper::after { content: attr(data-unit); font-size: .8rem; color: var(--ink-2); margin-left: 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+  </style>
+</head>
+<body>
+
+  <!-- 상단 바 -->
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="동원샘물 공주대리점 처음으로">
+      <span class="brand-drop" aria-hidden="true"></span>
+      <span>동원샘물 <b>공주대리점</b></span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a href="#recommend">맞춤 추천</a>
+      <a href="#compare">15L PET 비교</a>
+      <a href="#products">제품</a>
+      <a href="#order">문자 견적</a>
+    </nav>
+    <a class="topcall" href="tel:01057751920">010-5775-1920</a>
+  </header>
+
+  <!-- 1. 인트로 배너 -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-kicker">공주 · 세종 생수 배달 &amp; 냉온수기 기계임대</p>
+      <h1 class="hero-title">
+        <span class="line">신속한 배송,</span>
+        <span class="line">공주·세종 생수 배달의 기준</span>
+        <span class="line brand-line">동원샘물 공주대리점</span>
+      </h1>
+      <ul class="pill-list" aria-label="핵심 서비스">
+        <li>신속한 배송</li>
+        <li>공주,세종 배달</li>
+        <li>현장배달</li>
+        <li>기계임대</li>
+        <li>각종행사 배달</li>
+      </ul>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#recommend">내 상황에 맞는 생수 추천받기</a>
+        <a class="btn btn-ghost" href="#order">바로 문자 견적</a>
+      </div>
+      <p class="hero-contact">담당자 <b>유세희</b> · <a href="tel:01057751920">010-5775-1920</a></p>
+    </div>
+
+    <!-- 물결 SVG 애니메이션 -->
+    <div class="waves" aria-hidden="true">
+      <svg class="wave wave-back" viewBox="0 0 2880 160" preserveAspectRatio="none">
+        <path d="M0 80 C 240 20 480 140 720 80 S 1200 20 1440 80 S 1920 140 2160 80 S 2640 20 2880 80 V160 H0 Z" />
+      </svg>
+      <svg class="wave wave-mid" viewBox="0 0 2880 160" preserveAspectRatio="none">
+        <path d="M0 90 C 240 140 480 40 720 90 S 1200 140 1440 90 S 1920 40 2160 90 S 2640 140 2880 90 V160 H0 Z" />
+      </svg>
+      <svg class="wave wave-front" viewBox="0 0 2880 160" preserveAspectRatio="none">
+        <path d="M0 100 C 240 60 480 140 720 100 S 1200 60 1440 100 S 1920 140 2160 100 S 2640 60 2880 100 V160 H0 Z" />
+      </svg>
+    </div>
+    <div class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </section>
+
+  <!-- 키워드 마키 -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>신속한 배송</span><span>공주,세종 배달</span><span>현장배달</span><span>기계임대</span><span>각종행사 배달</span>
+      <span>신속한 배송</span><span>공주,세종 배달</span><span>현장배달</span><span>기계임대</span><span>각종행사 배달</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- 2. 상황별 맞춤 추천기 -->
+    <section class="section" id="recommend">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">STEP 1 · 맞춤 추천</span>
+          <h2>어디에서 드실 물인가요?</h2>
+          <p>용도를 고르시면 알맞은 생수와 기계임대 조합을 바로 보여드려요.</p>
+        </div>
+
+        <div class="use-grid reveal" role="tablist" aria-label="용도 선택">
+          <button class="use-card" role="tab" aria-selected="false" data-use="home">
+            <span class="use-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M8 22 24 9l16 13v17a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2Z"/><path d="M19 41V29h10v12"/></svg>
+            </span>
+            <strong>가정·사무실</strong>
+            <small>18.9L · 15L PET + 냉온수기</small>
+          </button>
+          <button class="use-card" role="tab" aria-selected="false" data-use="site">
+            <span class="use-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M6 38h36"/><path d="M12 38V22a12 12 0 0 1 24 0v16"/><path d="M8 22h32"/><path d="M24 10v-4"/></svg>
+            </span>
+            <strong>공사·작업 현장배달</strong>
+            <small>500ml 20입 · 2L 6입 대량</small>
+          </button>
+          <button class="use-card" role="tab" aria-selected="false" data-use="event">
+            <span class="use-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M10 40 20 14l14 14Z"/><path d="M30 8l2 4M38 14l-4 2M36 24l4 1"/><circle cx="17" cy="30" r="1.5"/><circle cx="22" cy="24" r="1.5"/></svg>
+            </span>
+            <strong>각종행사·단체 배달</strong>
+            <small>500ml · 330ml 20입 직배송</small>
+          </button>
+          <button class="use-card" role="tab" aria-selected="false" data-use="rental">
+            <span class="use-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><rect x="13" y="16" width="22" height="26" rx="3"/><path d="M18 16c0-6 12-6 12 0"/><path d="M20 26h3M25 26h3"/><path d="M18 34h12"/></svg>
+            </span>
+            <strong>냉온수기 기계임대</strong>
+            <small>정기배송 + 임대 맞춤 상담</small>
+          </button>
+        </div>
+
+        <div class="result" id="result" aria-live="polite">
+          <div class="result-empty">
+            <span class="result-empty-drop" aria-hidden="true"></span>
+            위에서 용도를 선택해 주세요.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 대용량 비교 -->
+    <section class="section section-sky" id="compare">
+      <div class="container compare-wrap">
+        <div class="compare-text">
+          <div class="section-head left reveal">
+            <span class="eyebrow">대용량 비교</span>
+            <h2>말통 걱정 없는<br />스파클 15L 새 PET</h2>
+            <p>기존 18.9L 말통과 무엇이 다른지 한눈에 비교해 보세요.</p>
+          </div>
+
+          <div class="table-scroll reveal">
+            <table class="compare-table">
+              <caption class="sr-only">기존 18.9L 말통과 스파클 15L 새 PET 비교</caption>
+              <thead>
+                <tr>
+                  <th scope="col">구분</th>
+                  <th scope="col">기존 18.9L 말통</th>
+                  <th scope="col" class="hl">스파클 15L 새 PET</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">빈통 분실 부담</th>
+                  <td>빈통 분실·파손 시 고객 부담</td>
+                  <td class="hl"><b>부담 ZERO</b><br /><span>보증·분실 걱정 없음</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">용기 위생</th>
+                  <td>세척 후 재사용하는 통</td>
+                  <td class="hl"><b>갓 생산된 새 PET</b><br /><span>매번 새 용기로 위생적</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">다 마신 뒤</th>
+                  <td>빈통 보관 후 반드시 회수</td>
+                  <td class="hl"><b>회수 요청 또는 분리배출</b><br /><span>편한 쪽으로 선택 가능</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">무게·취급</th>
+                  <td>약 19kg 대용량</td>
+                  <td class="hl"><b>15L로 한결 가볍게</b><br /><span>교체가 더 수월</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">냉온수기</th>
+                  <td>기계임대 연계 가능</td>
+                  <td class="hl"><b>기계임대 연계 가능</b><br /><span>설치 가능 여부 상담</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note reveal">※ 냉온수기 기종별 15L PET 장착 가능 여부는 상담 시 확인해 드립니다.</p>
+        </div>
+
+        <figure class="poster reveal">
+          <button class="poster-btn" type="button" data-modal-src="images/sparkle-15l-poster.png" data-modal-alt="스파클 15리터 대용량 프리미엄 생수 포스터" aria-label="스파클 15L 포스터 크게 보기">
+            <span class="poster-crop">
+              <img src="images/sparkle-15l-poster.png" alt="스파클 15리터 대용량 프리미엄 생수 포스터" loading="lazy" />
+            </span>
+            <span class="zoom-chip" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>
+              크게 보기
+            </span>
+          </button>
+          <figcaption>포스터를 누르면 크게 볼 수 있어요.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. 브랜드별 제품 쇼케이스 -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">제품 라인업</span>
+          <h2>동원샘물 &amp; 스파클 취급 제품</h2>
+          <p>동원샘물과 스파클의 주요 취급 제품을 용량과 용도에 맞게 확인해 보세요.</p>
+        </div>
+
+        <div class="brand-tabs reveal" role="tablist" aria-label="브랜드 선택">
+          <button class="brand-tab is-active" role="tab" aria-selected="true" data-brand="dongwon">동원샘물</button>
+          <button class="brand-tab" role="tab" aria-selected="false" data-brand="sparkle">스파클</button>
+          <button class="brand-tab" role="tab" aria-selected="false" data-brand="all">전체 보기</button>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. 문자 주문·견적서 생성기 -->
+    <section class="section section-deep" id="order">
+      <div class="container">
+        <div class="section-head reveal light">
+          <span class="eyebrow">STEP 2 · 원클릭 문자 견적</span>
+          <h2>고르기만 하면 문자가 완성돼요</h2>
+          <p>지역·배달 유형·수량을 선택하고 문자 보내기를 누르세요.</p>
+        </div>
+
+        <div class="order-wrap">
+          <form class="order-form reveal" id="orderForm" onsubmit="return false;">
+            <fieldset>
+              <legend>배달 지역</legend>
+              <div class="seg">
+                <label><input type="radio" name="region" value="공주" checked /><span>공주</span></label>
+                <label><input type="radio" name="region" value="세종" /><span>세종</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>배달 유형</legend>
+              <div class="seg">
+                <label><input type="radio" name="type" value="일반 배달" checked /><span>일반</span></label>
+                <label><input type="radio" name="type" value="현장배달" /><span>현장배달</span></label>
+                <label><input type="radio" name="type" value="각종행사 배달" /><span>각종행사 배달</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>냉온수기</legend>
+              <label class="check">
+                <input type="checkbox" name="rental" id="rental" />
+                <span class="check-box" aria-hidden="true"></span>
+                냉온수기 기계임대를 희망합니다
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>상품별 수량</legend>
+              <ul class="qty-list" id="qtyList"></ul>
+            </fieldset>
+
+            <fieldset>
+              <legend>추가 요청 <small>(선택)</small></legend>
+              <input class="text-input" type="text" id="extra" maxlength="80" placeholder="예) 12월 20일 오전 희망, 3층 사무실" />
+            </fieldset>
+          </form>
+
+          <aside class="order-preview reveal" aria-label="문자 미리보기">
+            <div class="phone">
+              <div class="phone-head">
+                <span class="avatar" aria-hidden="true">유</span>
+                <div>
+                  <b>유세희 담당자</b>
+                  <small>010-5775-1920</small>
+                </div>
+              </div>
+              <div class="bubble" id="msgPreview"></div>
+              <p class="char-count"><span id="charCount">0</span>자</p>
+            </div>
+            <div class="contact-box">
+              <div class="contact-row">
+                <p class="contact-who">담당자 유세희 · <a class="contact-tel" href="tel:01057751920">010-5775-1920</a></p>
+                <button class="num-copy" type="button" id="numCopyBtn" aria-label="담당자 번호 010-5775-1920 복사">번호 복사</button>
+              </div>
+              <p class="contact-guide">담당자 번호(010-5775-1920)를 휴대폰에 추가하신 뒤, 아래 [문구 복사]를 눌러 문자로 보내주시면 빠르게 문의 및 상담 가능합니다.</p>
+            </div>
+            <div class="order-actions">
+              <button class="btn btn-copy btn-block" type="button" id="copyBtn">문구 복사</button>
+              <button class="btn-text" type="button" id="resetBtn">수량 초기화</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">동원샘물 공주대리점</p>
+        <p>공주 · 세종 생수 배달 / 현장배달 / 각종행사 배달 / 냉온수기 기계임대</p>
+      </div>
+      <div class="footer-contact">
+        <p>담당자 유세희</p>
+        <a href="tel:01057751920">010-5775-1920</a>
+      </div>
+    </div>
+    <p class="copyright">© 동원샘물 공주대리점</p>
+  </footer>
+
+  <!-- 모바일 하단 고정 바 -->
+  <div class="dock" id="dock">
+    <a href="tel:01057751920" class="dock-call">전화</a>
+    <a href="#order" class="dock-sms">문자 견적 만들기</a>
+  </div>
+
+  <!-- 이미지 확대 모달 -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="이미지 크게 보기" hidden>
+    <button class="modal-close" type="button" aria-label="닫기">&times;</button>
+    <img id="modalImg" src="" alt="" />
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+/* ==========================================================
+   동원샘물 공주대리점 — 인터랙션 스크립트
+   ========================================================== */
+(function () {
+  'use strict';
+
+  var PHONE = '01057751920';
+  var GREETING = '안녕하세요, 동원샘물 공주대리점 유세희 담당자님.';
+
+  /* ---------- 제품 데이터 ---------- */
+  var PRODUCTS = [
+    { id: 'dw189',  benefit: '깊은 암반수의 깔끔한 물맛을 넉넉한 대용량으로 즐기는 가정·사무실용 대표 생수입니다.', brand: 'dongwon', brandName: '동원샘물', name: '동원샘물 18.9L',            short: '18.9L',  desc: '가정·사무실 냉온수기용 대용량',        img: 'images/dongwon-18.9l.png',     unit: '통',   tags: ['냉온수기', '정기배송'] },
+    { id: 'dw2',    benefit: '라벨이 없어 분리배출이 쉽고, 가정 식수와 요리용으로 넉넉히 쓰기 좋은 생수입니다.', brand: 'dongwon', brandName: '동원샘물', name: '동원샘물 무라벨 2L 6입',     short: '2L',     desc: '가정 상비용 · 현장 대용량 보급',        img: 'images/dongwon-2l.png',        unit: '묶음', tags: ['무라벨', '현장배달'] },
+    { id: 'dw500',  benefit: '휴대가 편한 무라벨 500ml로 작업 현장이나 각종 행사에서 나눠 마시기 좋습니다.', brand: 'dongwon', brandName: '동원샘물', name: '동원샘물 무라벨 500ml 20입', short: '500ml',  desc: '현장·행사 개인 지급용 휴대 사이즈',     img: 'images/dongwon-500ml.png',     unit: '묶음', tags: ['무라벨', '현장배달', '행사'] },
+    { id: 'sp189',  benefit: '100% 천연 암반수 말통으로 냉온수기 사용량이 많은 사무실과 매장에 경제적입니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 18.9L',               short: '18.9L',  desc: '냉온수기 정기배송 대용량',              img: 'images/sparkle-18.9l.png',     unit: '통',   tags: ['냉온수기', '정기배송'] },
+    { id: 'sp15',   benefit: '갓 생산된 새 PET 용기로 빈통 분실 걱정 없이 회수나 간편 분리배출이 가능합니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 15L 새 PET',          short: '15L',    desc: '빈통 분실 부담 ZERO · 갓 생산된 새 PET', img: 'images/sparkle-15l-poster.png', unit: '병',  tags: ['NEW', '분리배출 가능'], poster: true },
+    { id: 'sp2',    benefit: '라벨 제거 번거로움이 없는 친환경 페트로, 가정에서 매일 시원하게 마시기 좋습니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 무라벨 2L 6입',       short: '2L',     desc: '가정 상비용 · 현장 대용량 보급',        img: 'images/sparkle-2l.png',        unit: '묶음', tags: ['무라벨', '현장배달'] },
+    { id: 'sp500',  benefit: '목 넘김이 깔끔한 암반수 500ml 묶음으로 사무실 회의나 야외 활동에 실용적입니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 무라벨 500ml 20입',   short: '500ml',  desc: '현장·행사 개인 지급용 휴대 사이즈',     img: 'images/sparkle-500ml.png',     unit: '묶음', tags: ['무라벨', '행사'] },
+    { id: 'sp330',  benefit: '한 번에 남김없이 마시는 미니 용량으로 세미나, 방문객 응대, 각종 행사에 제격입니다.', brand: 'sparkle', brandName: '스파클',   name: '스파클 무라벨 소용량 330ml 20입', short: '330ml', desc: '행사·회의·답례용 소용량',         img: 'images/sparkle-330ml.png',     unit: '묶음', tags: ['소용량', '각종행사'] }
+  ];
+  var byId = {};
+  PRODUCTS.forEach(function (p) { byId[p.id] = p; });
+
+  /* ---------- 용도별 추천 데이터 ---------- */
+  var USES = {
+    home: {
+      label: '가정·사무실',
+      title: '18.9L · 15L PET 정기배송에\n냉온수기 기계임대까지',
+      desc: '매일 마시는 물은 대용량으로 편하게. 동원샘물·스파클 18.9L 또는 빈통 걱정 없는 스파클 15L 새 PET 중에서 골라 정기적으로 받아 보세요.',
+      products: ['dw189', 'sp189', 'sp15'],
+      checks: ['동원샘물·스파클 18.9L / 15L PET 선택', '냉온수기 기계임대 안내', '15L PET는 회수 요청 또는 분리배출 선택', '공주·세종 신속한 배송'],
+      sms: '[가정·사무실] 용도로 동원샘물·스파클 18.9L / 15L PET 배달과 냉온수기 기계임대 안내 문의드립니다.',
+      preset: { type: '일반 배달', rental: true }
+    },
+    site: {
+      label: '공사·작업 현장배달',
+      title: '무라벨 500ml 20입 대량 묶음\n2L 6입 신속 현장배달',
+      desc: '작업 인원이 많은 공사·작업 현장에 필요한 수량을 현장까지 신속하게 배달해 드립니다. 개인 지급은 500ml, 휴게실 비치는 2L가 좋아요.',
+      products: ['dw500', 'sp500', 'dw2', 'sp2'],
+      checks: ['무라벨 500ml 20입 대량 묶음', '2L 6입 대용량 보급', '공사·작업 현장까지 직접 현장배달', '공주·세종 신속한 배송'],
+      sms: '[공사·작업 현장배달] 용도로 무라벨 500ml 20입 대량 묶음 / 2L 6입 현장배달 문의드립니다.',
+      preset: { type: '현장배달', rental: false }
+    },
+    event: {
+      label: '각종행사·단체 배달',
+      title: '500ml · 소용량 330ml 20입\n행사장 직배송',
+      desc: '축제·체육대회·세미나·교회 및 단체 모임 등 각종행사 일정에 맞춰 행사장으로 바로 배달해 드립니다. 소용량 330ml는 회의·답례용으로 인기예요.',
+      products: ['sp500', 'dw500', 'sp330'],
+      checks: ['500ml 20입 · 소용량 330ml 20입', '행사 일정 맞춤 행사장 직배송', '단체 대량 주문 상담', '공주·세종 신속한 배송'],
+      sms: '[각종행사·단체 배달] 용도로 500ml / 소용량 330ml 20입 행사장 직배송 문의드립니다.',
+      preset: { type: '각종행사 배달', rental: false }
+    },
+    rental: {
+      label: '냉온수기 기계임대',
+      title: '18.9L · 15L 생수 정기배송\n+ 냉온수기 임대 맞춤 상담',
+      desc: '사용 인원과 설치 공간에 맞는 냉온수기 기계임대와 생수 정기배송을 함께 상담해 드립니다. 물이 떨어질 걱정 없이 관리받으세요.',
+      products: ['dw189', 'sp189', 'sp15'],
+      checks: ['냉온수기 기계임대 맞춤 상담', '18.9L·15L 생수 정기배송', '사용 인원·공간에 맞춘 배송 주기', '가정·사무실·매장 모두 가능'],
+      sms: '[냉온수기 기계임대] 18.9L·15L 생수 정기배송과 냉온수기 임대 맞춤 상담 문의드립니다.',
+      preset: { type: '일반 배달', rental: true }
+    }
+  };
+
+  /* ---------- 유틸 ---------- */
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $all(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+  function smsHref(body) {
+    var sep = isIOS ? '&' : '?';
+    return 'sms:' + PHONE + sep + 'body=' + encodeURIComponent(body);
+  }
+
+  var toastTimer;
+  function toast(msg) {
+    var t = $('#toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2200);
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy') ? resolve() : reject(); } catch (e) { reject(e); }
+      document.body.removeChild(ta);
+    });
+  }
+
+  function thumbHTML(p, cls) {
+    if (p.poster) return '<div class="' + cls + ' text-only">' + esc(p.short) + '</div>';
+    return '<div class="' + cls + '"><img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" /></div>';
+  }
+
+  /* ---------- 상단 바 / 하단 도크 ---------- */
+  var topbar = $('.topbar');
+  var dock = $('#dock');
+  var hero = $('.hero');
+  function onScroll() {
+    var y = window.scrollY;
+    topbar.classList.toggle('is-solid', y > 40);
+    var orderTop = $('#order').getBoundingClientRect().top;
+    var showDock = y > hero.offsetHeight * 0.6 && orderTop > window.innerHeight * 0.5;
+    dock.classList.toggle('show', showDock);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- 스크롤 등장 (IntersectionObserver) ---------- */
+  var io = null;
+  if ('IntersectionObserver' in window) {
+    io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          e.target.classList.add('is-visible');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  }
+  function observe(el, delay) {
+    if (delay) el.style.transitionDelay = delay + 'ms';
+    if (io) io.observe(el); else el.classList.add('is-visible');
+  }
+  $all('.reveal').forEach(function (el) { observe(el); });
+
+  /* ---------- 2. 상황별 추천기 ---------- */
+  var resultBox = $('#result');
+  var useCards = $all('.use-card');
+
+  function renderResult(key) {
+    var u = USES[key];
+    var body = GREETING + '\n' + u.sms;
+
+    var minis = u.products.map(function (id, i) {
+      var p = byId[id];
+      return '<div class="mini" style="animation-delay:' + (i * 70) + 'ms">' +
+        thumbHTML(p, 'mini-img') +
+        '<b>' + esc(p.name) + '</b><small>' + esc(p.brandName) + '</small></div>';
+    }).join('');
+
+    var checks = u.checks.map(function (c) { return '<li>' + esc(c) + '</li>'; }).join('');
+
+    resultBox.innerHTML =
+      '<article class="result-card">' +
+        '<div class="result-main">' +
+          '<span class="result-tag">' + esc(u.label) + ' 추천</span>' +
+          '<h3>' + esc(u.title).replace(/\n/g, '<br />') + '</h3>' +
+          '<p>' + esc(u.desc) + '</p>' +
+          '<div class="result-products">' + minis + '</div>' +
+        '</div>' +
+        '<div class="result-side">' +
+          '<h4>이런 서비스를 함께 받으세요</h4>' +
+          '<ul class="checklist">' + checks + '</ul>' +
+          '<p class="sms-preview">' + esc(body).replace(/\n/g, '<br />') + '</p>' +
+          '<a class="btn btn-primary btn-block" href="' + smsHref(body) + '">이 조건으로 문자 문의하기</a>' +
+          '<div class="result-sub">' +
+            '<button class="btn btn-outline" type="button" data-copy>문구 복사</button>' +
+            '<button class="btn btn-outline" type="button" data-to-order="' + key + '">수량 정해서 견적</button>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+
+    $('[data-copy]', resultBox).addEventListener('click', function () {
+      copyText(body).then(function () { toast('문의 문구를 복사했어요'); }, function () { toast('복사에 실패했어요. 직접 선택해 주세요'); });
+    });
+    $('[data-to-order]', resultBox).addEventListener('click', function () { applyPreset(key); });
+  }
+
+  useCards.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      useCards.forEach(function (b) { b.setAttribute('aria-selected', String(b === btn)); });
+      renderResult(btn.dataset.use);
+      if (window.innerWidth < 1000) {
+        setTimeout(function () { resultBox.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 60);
+      }
+    });
+  });
+
+  /* ---------- 4. 제품 쇼케이스 ---------- */
+  var grid = $('#productGrid');
+  grid.innerHTML = PRODUCTS.map(function (p) {
+    var tags = p.tags.map(function (t) { return '<span>' + esc(t) + '</span>'; }).join('');
+    return '<article class="product reveal" data-brand="' + p.brand + '" data-id="' + p.id + '">' +
+      '<button class="product-img" type="button" data-modal-src="' + esc(p.img) + '" data-modal-alt="' + esc(p.name) + '" aria-label="' + esc(p.name) + ' 크게 보기">' +
+        '<span class="badge ' + (p.brand === 'sparkle' ? 'sparkle' : '') + '">' + esc(p.brandName) + '</span>' +
+        '<img src="' + esc(p.img) + '" alt="' + esc(p.name) + '" loading="lazy" />' +
+      '</button>' +
+      '<div class="product-body">' +
+        '<h3>' + esc(p.name) + '</h3>' +
+        '<p>' + esc(p.desc) + '</p>' +
+        '<div class="tags">' + tags + '</div>' +
+        '<p class="product-benefit">' + esc(p.benefit) + '</p>' +
+      '</div>' +
+    '</article>';
+  }).join('');
+
+  var productEls = $all('.product', grid);
+  productEls.forEach(function (el, i) { observe(el, (i % 4) * 80); });
+
+  function filterBrand(brand, initial) {
+    productEls.forEach(function (el) {
+      var show = brand === 'all' || el.dataset.brand === brand;
+      el.classList.toggle('is-hidden', !show);
+      if (show && !initial) {
+        el.style.transitionDelay = '0ms';
+        el.classList.remove('enter');
+        void el.offsetWidth;
+        el.classList.add('enter', 'is-visible');
+      }
+    });
+  }
+  $all('.brand-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      $all('.brand-tab').forEach(function (t) {
+        var on = t === tab;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-selected', String(on));
+      });
+      filterBrand(tab.dataset.brand);
+    });
+  });
+  filterBrand('dongwon', true); // 동원샘물 우선 노출
+
+
+  /* ---------- 5. 문자 견적서 생성기 ---------- */
+  var form = $('#orderForm');
+  var qtyList = $('#qtyList');
+  var qty = {};
+
+  qtyList.innerHTML = PRODUCTS.map(function (p) {
+    qty[p.id] = 0;
+    return '<li class="qty-item" data-id="' + p.id + '">' +
+      thumbHTML(p, 'qty-thumb') +
+      '<span class="qty-name">' + esc(p.name) + '<small>' + esc(p.brandName) + '</small></span>' +
+      '<span class="stepper" data-unit="' + esc(p.unit) + '">' +
+        '<button type="button" data-step="-1" aria-label="' + esc(p.name) + ' 수량 빼기">−</button>' +
+        '<input type="number" inputmode="numeric" min="0" max="999" value="0" aria-label="' + esc(p.name) + ' 수량" />' +
+        '<button type="button" data-step="1" aria-label="' + esc(p.name) + ' 수량 더하기">+</button>' +
+      '</span>' +
+      '<span class="unit">' + esc(p.unit) + '</span>' +
+    '</li>';
+  }).join('');
+
+  function getQty(id) { return qty[id] || 0; }
+  function setQty(id, n) {
+    n = Math.max(0, Math.min(999, parseInt(n, 10) || 0));
+    qty[id] = n;
+    var li = $('.qty-item[data-id="' + id + '"]', qtyList);
+    $('input', li).value = n;
+    li.classList.toggle('on', n > 0);
+    updateMessage();
+  }
+
+  qtyList.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-step]');
+    if (!b) return;
+    var id = b.closest('.qty-item').dataset.id;
+    setQty(id, getQty(id) + parseInt(b.dataset.step, 10));
+  });
+  qtyList.addEventListener('input', function (e) {
+    if (e.target.matches('input')) setQty(e.target.closest('.qty-item').dataset.id, e.target.value);
+  });
+
+  function buildMessage() {
+    var region = form.region.value;
+    var type = form.type.value;
+    var rental = $('#rental').checked;
+    var items = PRODUCTS.filter(function (p) { return qty[p.id] > 0; })
+      .map(function (p) { return p.name + ' ' + qty[p.id] + p.unit; });
+    var extra = $('#extra').value.trim();
+
+    var msg = GREETING + '\n' +
+      '[지역: ' + region +
+      ' / 유형: ' + type +
+      ' / 상품: ' + (items.length ? items.join(', ') : '상담 후 결정') +
+      ' / 기계임대: ' + (rental ? '냉온수기 임대 희망' : '희망하지 않음') +
+      '] 배달 문의드립니다.';
+    if (extra) msg += '\n요청사항: ' + extra;
+    return msg;
+  }
+
+  var preview = $('#msgPreview');
+  function updateMessage() {
+    var msg = buildMessage();
+    preview.textContent = msg;
+    $('#charCount').textContent = msg.length;
+    preview.classList.remove('flash');
+    void preview.offsetWidth;
+    preview.classList.add('flash');
+  }
+
+  form.addEventListener('change', updateMessage);
+  $('#extra').addEventListener('input', updateMessage);
+
+  function flashButton(btn, doneText, ms) {
+    var original = btn.dataset.label || btn.textContent;
+    btn.dataset.label = original;
+    btn.textContent = doneText;
+    btn.classList.add('done');
+    clearTimeout(btn._t);
+    btn._t = setTimeout(function () { btn.textContent = original; btn.classList.remove('done'); }, ms || 2200);
+  }
+
+  $('#copyBtn').addEventListener('click', function () {
+    var btn = this;
+    copyText(buildMessage()).then(function () {
+      flashButton(btn, '✓ 문구 복사 완료');
+      toast('문구가 복사되었습니다! 010-5775-1920으로 문자를 보내주세요.');
+    }, function () { toast('복사에 실패했어요. 미리보기 문구를 직접 선택해 복사해 주세요'); });
+  });
+
+  $('#numCopyBtn').addEventListener('click', function () {
+    var btn = this;
+    copyText('010-5775-1920').then(function () {
+      flashButton(btn, '✓ 복사됨', 1800);
+      toast('담당자 번호 010-5775-1920을 복사했어요');
+    }, function () { toast('복사에 실패했어요. 번호를 직접 입력해 주세요'); });
+  });
+  $('#resetBtn').addEventListener('click', function () {
+    PRODUCTS.forEach(function (p) { setQty(p.id, 0); });
+    toast('수량을 초기화했어요');
+  });
+
+  function applyPreset(key) {
+    var u = USES[key];
+    $all('input[name="type"]', form).forEach(function (r) { r.checked = r.value === u.preset.type; });
+    $('#rental').checked = u.preset.rental;
+    updateMessage();
+    $('#order').scrollIntoView({ behavior: 'smooth' });
+    toast(u.label + ' 조건을 견적서에 적용했어요');
+  }
+
+  updateMessage();
+
+  /* ---------- 이미지 확대 모달 ---------- */
+  var modal = $('#modal');
+  var modalImg = $('#modalImg');
+  var lastFocus = null;
+
+  function openModal(src, alt) {
+    lastFocus = document.activeElement;
+    modalImg.src = src;
+    modalImg.alt = alt || '';
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    requestAnimationFrame(function () { modal.classList.add('open'); });
+    $('.modal-close', modal).focus();
+  }
+  function closeModal() {
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    setTimeout(function () { modal.hidden = true; modalImg.src = ''; }, 250);
+    if (lastFocus) lastFocus.focus();
+  }
+
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest('[data-modal-src]');
+    if (t) { openModal(t.dataset.modalSrc, t.dataset.modalAlt); return; }
+    if (!modal.hidden && (e.target === modal || e.target.closest('.modal-close'))) closeModal();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !modal.hidden) closeModal();
+  });
+})();
+  </script>
+</body>
+</html>
