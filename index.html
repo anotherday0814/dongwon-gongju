@@ -193,15 +193,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 /* 마키 */
-.marquee { background: var(--white); border-bottom: 1px solid var(--line); overflow: hidden; padding: 14px 0; }
-.marquee-track { display: flex; width: max-content; animation: marquee 26s linear infinite; }
+.marquee { background: var(--white); border-bottom: 1px solid var(--line); padding: 16px 20px; }
+.marquee-track { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 18px; max-width: var(--maxw); margin: 0 auto; }
 .marquee-track span {
-  display: inline-flex; align-items: center; gap: 18px; padding-right: 18px;
+  display: inline-flex; align-items: center; gap: 18px;
   font-weight: 800; font-size: 1.15rem; color: var(--deep); white-space: nowrap; letter-spacing: -.01em;
 }
-.marquee-track span::after { content: "💧"; font-size: .9rem; }
-@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-track span:not(:last-child)::after { content: "💧"; font-size: .9rem; }
+@media (max-width: 560px) { .marquee-track { gap: 6px 12px; } .marquee-track span { font-size: 1rem; gap: 12px; } }
 
 /* ---------- 공통 섹션 ---------- */
 .section { padding: 96px 0; }
@@ -632,10 +631,9 @@ legend small { color: var(--ink-2); font-weight: 600; }
     <div class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </section>
 
-  <!-- 키워드 마키 -->
+  <!-- 키워드 줄 (가운데 정렬) -->
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track">
-      <span>신속한 배송</span><span>공주,세종 배달</span><span>현장배달</span><span>기계임대</span><span>각종행사 배달</span>
       <span>신속한 배송</span><span>공주,세종 배달</span><span>현장배달</span><span>기계임대</span><span>각종행사 배달</span>
     </div>
   </div>
