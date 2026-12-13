@@ -1,5 +1,5 @@
 /* 동원샘물 공주대리점 — 오프라인 지원 서비스 워커 */
-const CACHE = 'dongwon-gongju-v1';
+const CACHE = 'dongwon-gongju-v2';
 const CORE = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png',

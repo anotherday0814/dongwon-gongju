@@ -307,17 +307,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* ---------- 3. 비교 ---------- */
 .compare-wrap { display: grid; grid-template-columns: 1.25fr .9fr; gap: 48px; align-items: center; }
 .compare-wrap > *, .order-wrap > *, .result-card > * { min-width: 0; }
-.table-scroll { overflow-x: auto; border-radius: var(--radius); box-shadow: var(--shadow); }
-.compare-table { width: 100%; border-collapse: collapse; background: var(--white); min-width: 520px; }
-.compare-table th, .compare-table td { padding: 16px 18px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; font-size: .97rem; }
-.compare-table thead th { background: #F3F8FF; font-size: .9rem; color: var(--ink-2); font-weight: 800; }
-.compare-table thead th.hl { background: var(--deep); color: var(--white); }
-.compare-table tbody th { width: 26%; color: var(--ink); font-weight: 800; white-space: nowrap; }
-.compare-table td { color: var(--ink-2); }
-.compare-table td.hl { background: rgba(232, 244, 255, .6); color: var(--deep); }
-.compare-table td.hl b { font-weight: 800; }
-.compare-table td.hl span { font-size: .87rem; color: var(--ink-2); }
-.compare-table tr:last-child th, .compare-table tr:last-child td { border-bottom: 0; }
+.pet-benefits { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.pet-benefits li {
+  display: flex; gap: 14px; align-items: flex-start; padding: 20px 18px; border-radius: var(--radius);
+  background: var(--white); box-shadow: var(--shadow); border: 1px solid rgba(10, 77, 162, .08);
+}
+.pet-ico { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 14px; background: var(--deep); color: var(--white); }
+.pet-ico svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.pet-benefits b { display: block; font-size: 1.02rem; font-weight: 800; color: var(--deep); letter-spacing: -.02em; line-height: 1.35; }
+.pet-benefits p { margin: 4px 0 0; font-size: .9rem; color: var(--ink-2); line-height: 1.5; }
+@media (max-width: 560px) { .pet-benefits { grid-template-columns: 1fr; gap: 10px; } .pet-benefits li { padding: 16px 14px; } }
 .note { font-size: .88rem; color: var(--ink-2); margin: 14px 2px 0; }
 
 .poster { margin: 0; text-align: center; }
@@ -420,6 +419,11 @@ legend small { color: var(--ink-2); font-weight: 600; }
 .qty-thumb.text-only { font-size: .7rem; font-weight: 800; color: var(--deep); background: var(--sky); }
 .qty-name { flex: 1; font-weight: 700; font-size: .93rem; line-height: 1.3; }
 .qty-name small { display: block; color: var(--ink-2); font-weight: 600; font-size: .78rem; }
+.ice-badge {
+  display: inline-block; margin-left: 4px; padding: 2px 8px; border-radius: 999px; vertical-align: 1px;
+  background: #E0F7FF; color: #0369A1; border: 1px solid #A5E3FA; font-style: normal; font-size: .72rem; font-weight: 800; white-space: nowrap;
+}
+.ice-badge::before { content: "❄ "; }
 .stepper { display: flex; align-items: center; gap: 4px; }
 .stepper button {
   width: 36px; height: 36px; border-radius: 10px; border: 1.5px solid var(--sky-2); background: var(--white);
@@ -563,10 +567,6 @@ legend small { color: var(--ink-2); font-weight: 600; }
 }
 
 @media (max-width: 560px) {
-  .compare-table { min-width: 0; }
-  .compare-table th, .compare-table td { padding: 12px 10px; font-size: .86rem; }
-  .compare-table tbody th { width: 24%; white-space: normal; }
-  .compare-table td.hl span { font-size: .78rem; }
   .qty-item { display: grid; grid-template-columns: 42px 1fr; grid-template-areas: "thumb name" "thumb step"; column-gap: 12px; row-gap: 6px; }
   .qty-thumb { grid-area: thumb; align-self: center; }
   .qty-name { grid-area: name; }
@@ -698,51 +698,29 @@ legend small { color: var(--ink-2); font-weight: 600; }
       <div class="container compare-wrap">
         <div class="compare-text">
           <div class="section-head left reveal">
-            <span class="eyebrow">대용량 비교</span>
+            <span class="eyebrow">NEW · 스파클 15L 새 PET</span>
             <h2>말통 걱정 없는<br />스파클 15L 새 PET</h2>
-            <p>기존 18.9L 말통과 무엇이 다른지 한눈에 비교해 보세요.</p>
+            <p>스파클 15L 새 PET의 장점을 한눈에 확인해 보세요.</p>
           </div>
 
-          <div class="table-scroll reveal">
-            <table class="compare-table">
-              <caption class="sr-only">기존 18.9L 말통과 스파클 15L 새 PET 비교</caption>
-              <thead>
-                <tr>
-                  <th scope="col">구분</th>
-                  <th scope="col">기존 18.9L 말통</th>
-                  <th scope="col" class="hl">스파클 15L 새 PET</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">빈통 분실 부담</th>
-                  <td>빈통 분실·파손 시 고객 부담</td>
-                  <td class="hl"><b>부담 ZERO</b><br /><span>보증·분실 걱정 없음</span></td>
-                </tr>
-                <tr>
-                  <th scope="row">용기 위생</th>
-                  <td>세척 후 재사용하는 통</td>
-                  <td class="hl"><b>갓 생산된 새 PET</b><br /><span>매번 새 용기로 위생적</span></td>
-                </tr>
-                <tr>
-                  <th scope="row">다 마신 뒤</th>
-                  <td>빈통 보관 후 반드시 회수</td>
-                  <td class="hl"><b>회수 요청 또는 분리배출</b><br /><span>편한 쪽으로 선택 가능</span></td>
-                </tr>
-                <tr>
-                  <th scope="row">무게·취급</th>
-                  <td>약 19kg 대용량</td>
-                  <td class="hl"><b>15L로 한결 가볍게</b><br /><span>교체가 더 수월</span></td>
-                </tr>
-                <tr>
-                  <th scope="row">냉온수기</th>
-                  <td>기계임대 연계 가능</td>
-                  <td class="hl"><b>기계임대 연계 가능</b><br /><span>설치 가능 여부 상담</span></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="note reveal">※ 냉온수기 기종별 15L PET 장착 가능 여부는 상담 시 확인해 드립니다.</p>
+          <ul class="pet-benefits">
+            <li class="reveal">
+              <span class="pet-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span>
+              <div><b>빈통 분실 부담 ZERO</b><p>보증금이나 빈통 분실·파손 걱정 없이 편하게 드세요.</p></div>
+            </li>
+            <li class="reveal">
+              <span class="pet-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/><path d="M9.5 14.5a2.5 2.5 0 0 0 2.5 2.5"/></svg></span>
+              <div><b>갓 생산된 위생적인 새 PET</b><p>재사용 통이 아닌 매번 새 용기로 깨끗하게 받아요.</p></div>
+            </li>
+            <li class="reveal">
+              <span class="pet-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 19H4.5a1.5 1.5 0 0 1-1.3-2.2L5.5 13"/><path d="m8 6.5 1.3-2.2a1.5 1.5 0 0 1 2.6 0L14 8"/><path d="M17 19h2.5a1.5 1.5 0 0 0 1.3-2.2L18.5 13"/><path d="m4 13 1.5 0 0-1.5M12.5 8H14V6.5M15 19l-1.5 1.5M15 19l-1.5-1.5"/><path d="M7 19h8"/></svg></span>
+              <div><b>회수 요청 또는 분리배출 선택</b><p>다 마신 뒤 회수를 요청하거나 간편하게 분리배출하세요.</p></div>
+            </li>
+            <li class="reveal">
+              <span class="pet-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8l-1 3h-6Z"/><path d="M7 7h10a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8a1 1 0 0 1 1-1Z"/><path d="M6 12h12"/></svg></span>
+              <div><b>넉넉한 15L, 한결 가벼운 교체</b><p>대용량은 그대로, 들고 옮기기는 더 수월해요.</p></div>
+            </li>
+          </ul>
         </div>
 
         <figure class="poster reveal">
@@ -1132,11 +1110,19 @@ legend small { color: var(--ink-2); font-weight: 600; }
   var qtyList = $('#qtyList');
   var qty = {};
 
-  qtyList.innerHTML = PRODUCTS.map(function (p) {
+  // 문자 견적 상품 순서 (요청 순서대로, 나머지는 그 뒤)
+  var QTY_ORDER = ['dw189', 'sp189', 'dw500', 'sp500', 'sp330'];
+  var ICE_OK = { dw500: true, sp500: true, sp330: true }; // 하계 시즌 얼음물 가능
+  var QTY_PRODUCTS = QTY_ORDER.map(function (id) { return byId[id]; })
+    .concat(PRODUCTS.filter(function (p) { return QTY_ORDER.indexOf(p.id) < 0; }));
+
+  qtyList.innerHTML = QTY_PRODUCTS.map(function (p) {
     qty[p.id] = 0;
     return '<li class="qty-item" data-id="' + p.id + '">' +
       thumbHTML(p, 'qty-thumb') +
-      '<span class="qty-name">' + esc(p.name) + '<small>' + esc(p.brandName) + '</small></span>' +
+      '<span class="qty-name">' + esc(p.name) +
+        (ICE_OK[p.id] ? ' <em class="ice-badge">하계 시즌 얼음물 가능</em>' : '') +
+        '<small>' + esc(p.brandName) + '</small></span>' +
       '<span class="stepper" data-unit="' + esc(p.unit) + '">' +
         '<button type="button" data-step="-1" aria-label="' + esc(p.name) + ' 수량 빼기">−</button>' +
         '<input type="number" inputmode="numeric" min="0" max="999" value="0" aria-label="' + esc(p.name) + ' 수량" />' +
@@ -1170,7 +1156,7 @@ legend small { color: var(--ink-2); font-weight: 600; }
     var region = form.region.value;
     var type = form.type.value;
     var rental = $('#rental').checked;
-    var items = PRODUCTS.filter(function (p) { return qty[p.id] > 0; })
+    var items = QTY_PRODUCTS.filter(function (p) { return qty[p.id] > 0; })
       .map(function (p) { return p.name + ' ' + qty[p.id] + p.unit; });
     var extra = $('#extra').value.trim();
 
