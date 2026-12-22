@@ -1,11 +1,12 @@
 /* 동원샘물 공주대리점 — 오프라인 지원 서비스 워커 */
-const CACHE = 'dongwon-gongju-v3';
+const CACHE = 'dongwon-gongju-v4';
 const CORE = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png',
   './images/dongwon-18.9l.png', './images/dongwon-2l.png', './images/dongwon-500ml.png',
   './images/sparkle-18.9l.png', './images/sparkle-2l.png', './images/sparkle-500ml.png',
-  './images/sparkle-330ml.png', './images/sparkle-15l-poster.png', './images/sparkle-15l.png'
+  './images/sparkle-330ml.png', './images/sparkle-15l-poster.png', './images/sparkle-15l.png',
+  './images/paper-cup.jpg', './images/maxim-coffee-210.jpg', './images/water-cooler.jpg'
 ];
 
 self.addEventListener('install', (e) => {
