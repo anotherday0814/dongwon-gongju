@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>동원샘물 공주대리점 | 공주·세종 생수 배달 · 냉온수기 기계임대</title>
-  <meta name="description" content="신속한 배송, 공주·세종 생수 배달의 기준. 동원샘물·스파클 18.9L, 15L PET, 2L, 500ml, 330ml 가정·사무실·현장배달·각종행사 배달과 냉온수기 기계임대. 담당자 010-5775-1920 · 전화번호 0418551920" />
+  <meta name="description" content="신속한 배송, 공주·세종 생수 배달의 기준. 동원샘물·스파클 18.9L, 15L PET, 2L, 500ml, 330ml 가정·사무실·현장배달·각종행사 배달과 냉온수기 기계임대. 담당자 010-5775-1920 · 전화번호 041-855-1920" />
   <meta property="og:title" content="동원샘물 공주대리점 — 공주·세종 생수 배달" />
   <meta property="og:description" content="신속한 배송 · 공주,세종 배달 · 현장배달 · 기계임대 · 각종행사 배달" />
   <meta property="og:image" content="images/dongwon-18.9l.png" />
@@ -163,9 +163,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 34px; animation: rise .9s .75s var(--ease) both; }
 .hero-contact { margin: 22px 0 0; opacity: .9; animation: rise .9s .85s var(--ease) both; }
 .hero-contact a { font-weight: 800; text-decoration: none; border-bottom: 1.5px solid rgba(255, 255, 255, .6); }
-.hero-cta { align-items: flex-start; }
-.cta-new { display: flex; flex-direction: column; align-items: center; gap: 8px; }
-.cta-tag { display: inline-block; padding: 4px 12px; border-radius: 999px; background: var(--white); color: var(--deep); font-size: .85rem; font-weight: 800; box-shadow: 0 4px 12px rgba(3, 24, 56, .2); }
+.cta-tag { display: inline-block; margin-right: 8px; padding: 3px 10px; border-radius: 999px; background: var(--white); color: var(--deep); font-size: .8rem; font-weight: 800; line-height: 1.4; }
 .btn-existing { background: var(--white); color: var(--deep); border-color: var(--white); }
 .btn-existing:hover { background: var(--sky); }
 .hero-contact + .hero-contact { margin-top: 6px; }
@@ -286,6 +284,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .result-tag { display: inline-block; font-size: .82rem; font-weight: 800; color: var(--deep); background: var(--sky); padding: 5px 12px; border-radius: 999px; }
 .result-main h3 { margin: 12px 0 8px; font-size: 1.55rem; letter-spacing: -.03em; line-height: 1.3; }
 .result-main > p { margin: 0 0 20px; color: var(--ink-2); }
+.result-main .result-note { display: inline-block; margin: -4px 0 18px; padding: 8px 14px; border-radius: 10px; background: var(--sky); color: var(--deep); font-weight: 800; }
+.result-main .result-note::before { content: "❄ "; }
 .result-products { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 12px; margin-bottom: 22px; }
 .mini {
   border: 1px solid var(--line); border-radius: 14px; padding: 10px; background: #FAFCFF;
@@ -548,7 +548,7 @@ legend small { color: var(--ink-2); font-weight: 600; }
   .use-grid { grid-template-columns: repeat(2, 1fr); }
   .result-card { grid-template-columns: 1fr; }
   .compare-wrap { grid-template-columns: 1fr; }
-  .poster { max-width: 460px; margin: 0 auto; }
+  .poster { width: 100%; max-width: 460px; margin: 0 auto; }
   .order-wrap { grid-template-columns: 1fr; }
   .order-preview { position: static; }
 }
@@ -562,7 +562,6 @@ legend small { color: var(--ink-2); font-weight: 600; }
   .hero-title .brand-line::before, .hero-title .brand-line::after { width: 18px; margin: 0 8px; }
   .pill-list li { font-size: .9rem; padding: 8px 14px; }
   .hero-cta .btn { width: 100%; }
-  .hero-cta > * { width: 100%; }
   .use-card { padding: 18px 16px; }
   .use-card strong { font-size: 1rem; }
   .use-card[aria-selected="true"]::after { display: none; }
@@ -634,15 +633,12 @@ legend small { color: var(--ink-2); font-weight: 600; }
         <li>각종행사 배달</li>
       </ul>
       <div class="hero-cta">
-        <div class="cta-new">
-          <a class="btn btn-primary" href="#recommend">내 상황에 맞는 생수 추천받기</a>
-          <span class="cta-tag">신규 고객</span>
-        </div>
+        <a class="btn btn-primary" href="#recommend"><span class="cta-tag">신규 고객</span>내 상황에 맞는 생수 추천받기</a>
         <a class="btn btn-ghost" href="#order">바로 문자 견적</a>
         <a class="btn btn-existing" href="#order" id="existingBtn">기존 고객</a>
       </div>
       <p class="hero-contact">담당자 · <a href="tel:01057751920">010-5775-1920</a></p>
-      <p class="hero-contact">전화번호 · <a href="tel:0418551920">0418551920</a></p>
+      <p class="hero-contact">전화번호 · <a href="tel:0418551920">041-855-1920</a></p>
     </div>
 
     <!-- 물결 SVG 애니메이션 -->
@@ -750,7 +746,7 @@ legend small { color: var(--ink-2); font-weight: 600; }
         <figure class="poster reveal">
           <button class="poster-btn" type="button" data-modal-src="images/sparkle-15l-poster.png" data-modal-alt="스파클 15리터 대용량 프리미엄 생수 포스터" aria-label="스파클 15L 포스터 크게 보기">
             <span class="poster-crop">
-              <img src="images/sparkle-15l-poster.png" alt="스파클 15리터 대용량 프리미엄 생수 포스터" loading="lazy" />
+              <img src="images/sparkle-15l-poster.png" alt="스파클 15리터 대용량 프리미엄 생수 포스터" width="1000" height="1335" loading="lazy" />
             </span>
             <span class="zoom-chip" aria-hidden="true">
               <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg>
@@ -868,7 +864,7 @@ legend small { color: var(--ink-2); font-weight: 600; }
       <div class="footer-contact">
         <p>담당자</p>
         <a href="tel:01057751920">010-5775-1920</a>
-        <p class="footer-biz">전화번호 <a href="tel:0418551920">0418551920</a></p>
+        <p class="footer-biz">전화번호 <a href="tel:0418551920">041-855-1920</a></p>
       </div>
     </div>
     <p class="copyright">© 동원샘물 공주대리점</p>
@@ -916,6 +912,7 @@ legend small { color: var(--ink-2); font-weight: 600; }
   PRODUCTS.forEach(function (p) { byId[p.id] = p; });
   // 추천 카드에만 보이는 냉온수기 (견적 수량 목록에는 넣지 않음)
   byId.cooler = { id: 'cooler', name: '냉온수기 기계임대', brandName: '임대 상담', img: 'images/water-cooler.jpg' };
+  byId.coolerDay = { id: 'coolerDay', name: '냉온수기 당일 임대', brandName: '행사용 임대', img: 'images/water-cooler.jpg' };
 
   /* ---------- 용도별 추천 데이터 ---------- */
   var USES = {
@@ -941,7 +938,8 @@ legend small { color: var(--ink-2); font-weight: 600; }
       label: '각종행사·단체 배달',
       title: '500ml · 소용량 330ml 20입\n행사장 직배송',
       desc: '축제·체육대회·세미나·교회 및 단체 모임 등 각종행사 일정에 맞춰 행사장으로 바로 배달해 드립니다. 소용량 330ml는 회의·답례용으로 인기예요.',
-      products: ['sp500', 'dw500', 'sp330'],
+      products: ['sp500', 'dw500', 'sp330', 'coolerDay'],
+      note: '냉온수기 당일 임대 가능합니다.',
       checks: ['500ml 20입 · 소용량 330ml 20입', '행사 일정 맞춤 행사장 직배송', '단체 대량 주문 상담', '공주·세종 신속한 배송'],
       sms: '[각종행사·단체 배달] 용도로 500ml / 소용량 330ml 20입 행사장 직배송 문의드립니다.',
       preset: { type: '각종행사 배달', rental: false }
@@ -1061,6 +1059,7 @@ legend small { color: var(--ink-2); font-weight: 600; }
           '<span class="result-tag">' + esc(u.label) + ' 추천</span>' +
           '<h3>' + esc(u.title).replace(/\n/g, '<br />') + '</h3>' +
           '<p>' + esc(u.desc) + '</p>' +
+          (u.note ? '<p class="result-note">' + esc(u.note) + '</p>' : '') +
           '<div class="result-products">' + minis + '</div>' +
         '</div>' +
         '<div class="result-side">' +
@@ -1260,12 +1259,6 @@ legend small { color: var(--ink-2); font-weight: 600; }
   }
 
   updateMessage();
-
-  // 기존 고객: 문자 견적 화면 맨 아래(문구 복사)로 이동
-  $('#existingBtn').addEventListener('click', function (e) {
-    e.preventDefault();
-    $('#order .order-wrap').scrollIntoView({ behavior: 'smooth', block: 'end' });
-  });
 
   /* ---------- 이미지 확대 모달 ---------- */
   var modal = $('#modal');
