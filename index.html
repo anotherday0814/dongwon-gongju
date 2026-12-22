@@ -843,10 +843,10 @@ legend small { color: var(--ink-2); font-weight: 600; }
                 <p class="contact-who">담당자 · <a class="contact-tel" href="tel:01057751920">010-5775-1920</a></p>
                 <button class="num-copy" type="button" id="numCopyBtn" aria-label="담당자 번호 010-5775-1920 복사">번호 복사</button>
               </div>
-              <p class="contact-guide">담당자 번호(010-5775-1920)를 휴대폰에 추가하신 뒤, 아래 [문구 복사]를 눌러 문자로 보내주시면 빠르게 문의 및 상담 가능합니다.</p>
+              <p class="contact-guide">아래 [문자 보내기]를 누르면 휴대폰 문자앱이 열리고 담당자 번호와 견적 문구가 자동으로 입력됩니다. 전송만 누르시면 빠르게 문의 및 상담 가능합니다.</p>
             </div>
             <div class="order-actions" id="orderBottom">
-              <button class="btn btn-copy btn-block" type="button" id="copyBtn">문구 복사</button>
+              <a class="btn btn-copy btn-block" id="smsBtn" href="sms:01057751920">문자 보내기</a>
               <button class="btn-text" type="button" id="resetBtn">수량 초기화</button>
             </div>
           </aside>
@@ -1208,10 +1208,12 @@ legend small { color: var(--ink-2); font-weight: 600; }
   }
 
   var preview = $('#msgPreview');
+  var smsBtn = $('#smsBtn');
   function updateMessage() {
     var msg = buildMessage();
     preview.textContent = msg;
     $('#charCount').textContent = msg.length;
+    smsBtn.href = smsHref(msg);
     preview.classList.remove('flash');
     void preview.offsetWidth;
     preview.classList.add('flash');
@@ -1229,12 +1231,13 @@ legend small { color: var(--ink-2); font-weight: 600; }
     btn._t = setTimeout(function () { btn.textContent = original; btn.classList.remove('done'); }, ms || 2200);
   }
 
-  $('#copyBtn').addEventListener('click', function () {
-    var btn = this;
-    copyText(buildMessage()).then(function () {
-      flashButton(btn, '✓ 문구 복사 완료');
-      toast('문구가 복사되었습니다! 010-5775-1920으로 문자를 보내주세요.');
-    }, function () { toast('복사에 실패했어요. 미리보기 문구를 직접 선택해 복사해 주세요'); });
+  // 문자 보내기: 휴대폰 문자앱을 열고 견적 문구를 입력해 둠 (PC 대비 문구도 복사)
+  smsBtn.addEventListener('click', function () {
+    var msg = buildMessage();
+    smsBtn.href = smsHref(msg);
+    copyText(msg).then(function () {
+      toast('문자앱이 열리지 않으면 복사된 문구를 010-5775-1920으로 보내주세요');
+    }, function () {});
   });
 
   $('#numCopyBtn').addEventListener('click', function () {
