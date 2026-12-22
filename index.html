@@ -1231,13 +1231,9 @@ legend small { color: var(--ink-2); font-weight: 600; }
     btn._t = setTimeout(function () { btn.textContent = original; btn.classList.remove('done'); }, ms || 2200);
   }
 
-  // 문자 보내기: 휴대폰 문자앱을 열고 견적 문구를 입력해 둠 (PC 대비 문구도 복사)
+  // 문자 보내기: 휴대폰 문자앱을 열고 견적 문구를 입력해 둠
   smsBtn.addEventListener('click', function () {
-    var msg = buildMessage();
-    smsBtn.href = smsHref(msg);
-    copyText(msg).then(function () {
-      toast('문자앱이 열리지 않으면 복사된 문구를 010-5775-1920으로 보내주세요');
-    }, function () {});
+    smsBtn.href = smsHref(buildMessage());
   });
 
   $('#numCopyBtn').addEventListener('click', function () {
