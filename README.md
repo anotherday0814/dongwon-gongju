@@ -22,4 +22,4 @@
 
 ## 배포
 
-Settings → Pages → Branch `main` / `/ (root)` 저장 → `https://anotherday0814.github.io/dongwon-gongju/`
+Settings → Pages → Branch `main` / `/ (root)` 저장 → `https://동원샘물공주대리점.com/` (`xn--ob0bq8itsa04pc5bfznuzkkpcvyc.com`, 가비아 등록 · `CNAME` 파일로 연결)
